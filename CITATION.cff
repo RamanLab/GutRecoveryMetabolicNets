@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "GutRecoveryMetabolicNets"
+type: software
+abstract: "The MetQuest-based scripts used to study metabolic interactions among gut bacteria during recovery of the gut microbiome."
+authors:
+  - given-names: "Aarthi"
+    family-names: "Ravikrishnan"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/GutRecoveryMetabolicNets"
+url: "https://ramanlab.github.io/software/gutrecoverymetabolicnets/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Unraveling microbial interactions in the gut microbiome"
+  authors:
+    - given-names: "Aarthi"
+      family-names: "Ravikrishnan"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "bioRxiv"
+  year: 2021
+  doi: "10.1101/2021.05.17.444446"
+
